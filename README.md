@@ -38,11 +38,76 @@ The maximum possible groupings of adjacent ones are already shown in the figure.
 
 **PROGRAM**
 
-/* Program for flipflops and verify its truth table in quartus using Verilog programming. Developed by: RegisterNumber:
+/* Program for flipflops and verify its truth table in quartus using Verilog programming. 
+```
+Developed by:Joel Benedict AP
+RegisterNumber:212225050019
+```
+```
+if (!reset)
+
+begin
+
+    q <= 0;
+    
+    qb <= 1;
+
+end
+
+else
+
+begin
+
+    if (j == 0 && k == 0)
+    
+    begin
+    
+        q <= q;
+        
+        qb <= qb;
+    
+    end
+    
+    else if (j == 0 && k == 1)
+    
+    begin
+    
+        q <= 0;
+        
+        qb <= 1;
+    
+    end
+    
+    else if (j == 1 && k == 0)
+    
+    begin
+    
+        q <= 1;
+        
+        qb <= 0;
+   
+    end
+    
+    
+    else if (j == 1 && k == 1)
+    
+    begin
+    
+        q <= ~q;
+        
+        qb <= ~qb;
+    
+    end
+
+end
+```
 */
 
 **RTL LOGIC FOR FLIPFLOPS**
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/2e33dcad-bf23-47a9-989d-9b76189cd73e" />
 
 **TIMING DIGRAMS FOR FLIP FLOPS**
+<img width="1912" height="946" alt="image" src="https://github.com/user-attachments/assets/68dd4d53-cb29-44c8-a301-edb84af83396" />
 
 **RESULTS**
+Thus, the JK Flip-Flop was successfully implemented using Verilog HDL with an if-else behavioral description, and its functionality was verified according to the JK flip-flop functional table. The flip-flop performed hold, set, reset, and toggle operations correctly for the corresponding input combinations.
